@@ -3,5 +3,8 @@
     <!-- Brings XrmToolBox.Extensibility, McTools.Xrm.Connection and the Dataverse SDK.
          These ship with XrmToolBox itself, so only the tool DLL goes into the package. -->
     <PackageReference Include="XrmToolBoxPackage" Version="1.2025.10.74" ExcludeAssets="runtime" />
+    <!-- XrmToolBoxPackage 1.2025.10.74 resolves MscrmTools.Xrm.Connection 1.2025.7.63, but its
+         XrmToolBox.Extensibility.dll was compiled against 1.2025.9.64 (error CS1705). Pin the matching version. -->
+    <PackageReference Include="MscrmTools.Xrm.Connection" Version="1.2025.9.64" ExcludeAssets="runtime" />
   </ItemGroup>
 </Project>
