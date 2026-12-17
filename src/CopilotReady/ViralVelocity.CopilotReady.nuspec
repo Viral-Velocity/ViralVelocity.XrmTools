@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>ViralVelocity.CopilotReady</id>
+    <version>$version$</version>
+    <title>Copilot Ready</title>
+    <authors>Viral Velocity</authors>
+    <owners>Viral Velocity</owners>
+    <license type="expression">MIT</license>
+    <projectUrl>https://github.com/Viral-Velocity/ViralVelocity.XrmTools</projectUrl>
+    <iconUrl>https://raw.githubusercontent.com/Viral-Velocity/ViralVelocity.XrmTools/main/assets/icons/copilot-ready-128.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>Describe your tables and columns so Copilot and agents understand your data.</summary>
+    <description>Copilot Ready scores how well your Dataverse tables and columns are described for Microsoft Copilot, Copilot Studio agents and Dataverse search. Draft missing descriptions and synonyms with your own Azure OpenAI or OpenAI-compatible endpoint (metadata only, never record data), review and edit them, then save the accepted ones into an unmanaged solution and publish. Free and open source from Viral Velocity.</description>
+    <releaseNotes>First release.</releaseNotes>
+    <copyright>Copyright © 2026 Viral Velocity Ltd</copyright>
+    <tags>XrmToolBox Dataverse Dynamics365 PowerPlatform Copilot AI Metadata Descriptions CopilotStudio Agents ViralVelocity</tags>
+    <dependencies>
+      <group targetFramework=".NETFramework4.8">
+        <dependency id="XrmToolBox" version="1.2025.10.74" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <!-- XrmToolBox only installs files under Plugins. Only the tool DLL ships: everything else comes with XrmToolBox. -->
+    <file src="ViralVelocity.CopilotReady.dll" target="lib\net48\Plugins\ViralVelocity.CopilotReady.dll" />
+  </files>
+</package>

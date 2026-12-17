@@ -1,0 +1,37 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <!-- XrmToolBox convention: 1.YYYY.M.build. Keep the NuGet version equal to the assembly version,
+         or the Tool Library will always show an update as available. -->
+    <Version>1.2026.12.1</Version>
+    <FileVersion>$(Version)</FileVersion>
+    <AssemblyVersion>$(Version)</AssemblyVersion>
+    <Authors>Viral Velocity Ltd</Authors>
+    <Company>Viral Velocity Ltd</Company>
+    <Product>Viral Velocity XrmTools</Product>
+    <Copyright>Copyright © 2026 Viral Velocity Ltd</Copyright>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <VvRoot>$(MSBuildThisFileDirectory)..\</VvRoot>
+    <IsPackable>true</IsPackable>
+    <NuspecProperties>version=$(Version)</NuspecProperties>
+    <PackageOutputPath>$(VvRoot)artifacts\</PackageOutputPath>
+    <NoWarn>$(NoWarn);CS0067</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.ComponentModel.Composition" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="Microsoft.CSharp" />
+    <!-- Shared suite code is compiled into every tool, so each tool ships as one DLL. -->
+    <Compile Include="$(VvRoot)src\Shared\**\*.cs" Link="Shared\%(RecursiveDir)%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

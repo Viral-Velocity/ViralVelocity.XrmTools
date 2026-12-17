@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>ViralVelocity.MorningCheck</AssemblyName>
+    <RootNamespace>ViralVelocity.MorningCheck</RootNamespace>
+    <Title>Morning Check</Title>
+    <Description>One-click daily health check for a Dataverse environment.</Description>
+  </PropertyGroup>
+</Project>

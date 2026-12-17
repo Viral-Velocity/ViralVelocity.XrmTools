@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>ViralVelocity.RecordXray</AssemblyName>
+    <RootNamespace>ViralVelocity.RecordXray</RootNamespace>
+    <Title>Record X-ray</Title>
+    <Description>The full story of one Dataverse record on a single timeline.</Description>
+  </PropertyGroup>
+</Project>

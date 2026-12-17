@@ -1,0 +1,489 @@
+{
+  "checked": "2026-12-13",
+  "sources": [
+    "https://learn.microsoft.com/power-apps/maker/data-platform/data-platform-restricted-entities",
+    "https://learn.microsoft.com/dynamics365/field-service/license-compliance-field-service"
+  ],
+  "rule": "Creating, updating or deleting rows in these tables needs the matching Dynamics 365 licence. Reading them doesn't.",
+  "tables": [
+    {
+      "logicalName": "msdyn_actual",
+      "name": "Actual",
+      "apps": [
+        "Field Service",
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_bpf_baa0a411a239410cb8bded8b5fdd88e3",
+      "name": "Agreement Business Process",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_bookingjournal",
+      "name": "Booking journal",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_bookingsetupmetadata",
+      "name": "Booking Setup Metadata",
+      "apps": [
+        "Field Service",
+        "Project Service Automation",
+        "Customer Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_bookingtimestamp",
+      "name": "Booking timestamp",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "incident",
+      "name": "Case",
+      "apps": [
+        "Customer Service"
+      ],
+      "note": "Power Apps, Power Automate, Power Pages or Copilot Studio users can create cases and update or delete cases they created themselves. Working cases created by others needs Dynamics 365 Customer Service."
+    },
+    {
+      "logicalName": "msdyn_bpf_989e9b1857e24af18787d5143b67523b",
+      "name": "Case to Work Order Business Process",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_configuration",
+      "name": "Configuration",
+      "apps": [
+        "Field Service",
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "entitlement",
+      "name": "Entitlement",
+      "apps": [
+        "Customer Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_estimateline",
+      "name": "Estimate Line",
+      "apps": [
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_estimate",
+      "name": "Estimate",
+      "apps": [
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_fact",
+      "name": "Fact",
+      "apps": [
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_fieldservicesetting",
+      "name": "Field service setting",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_fieldservicesystemjob",
+      "name": "Field Service System Job",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "goal",
+      "name": "Goal",
+      "apps": [
+        "Sales"
+      ]
+    },
+    {
+      "logicalName": "msdyn_inventoryjournal",
+      "name": "Inventory Journal",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_bpf_d8f9dc7f099f44db9d641dd81fbd470d",
+      "name": "Invoice Process",
+      "apps": [
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "journey",
+      "name": "Journey",
+      "apps": [
+        "Marketing"
+      ]
+    },
+    {
+      "logicalName": "knowledgearticle",
+      "name": "Knowledge article",
+      "apps": [
+        "Customer Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_organizationalunit",
+      "name": "Organizational Unit",
+      "apps": [
+        "Field Service",
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_productinventory",
+      "name": "Product Inventory",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_projectparameter",
+      "name": "Project Parameter",
+      "apps": [
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_bpf_665e73aa18c247d886bfc50499c73b82",
+      "name": "Project Stages",
+      "apps": [
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_projecttaskdependency",
+      "name": "Project Task Dependency",
+      "apps": [
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_projecttask",
+      "name": "Project Task",
+      "apps": [
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_projecteam",
+      "name": "Project Team Member",
+      "apps": [
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_bpf_2c5fe86acc8b414b8322ae571000c799",
+      "name": "Purchase Order Business Process",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_resourceassignmentdetail",
+      "name": "Resource Assignment Detail (Deprecated)",
+      "apps": [
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_resourceassignment",
+      "name": "Resource Assignment",
+      "apps": [
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_workorderresourcerestriction",
+      "name": "Resource Restriction (Deprecated)",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "routingrule",
+      "name": "Routing rule set",
+      "apps": [
+        "Customer Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_scheduleboardsetting",
+      "name": "Schedule Board Setting",
+      "apps": [
+        "Field Service",
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_schedulingparameter",
+      "name": "Scheduling Parameter",
+      "apps": [
+        "Field Service",
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "sla",
+      "name": "SLA",
+      "apps": [
+        "Customer Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_systemuserschedulersetting",
+      "name": "System User Scheduler Setting",
+      "apps": [
+        "Field Service",
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_transactionconnection",
+      "name": "Transaction Connection",
+      "apps": [
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_transactionorigin",
+      "name": "Transaction Origin",
+      "apps": [
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_transactiontype",
+      "name": "Transaction Type",
+      "apps": [
+        "Project Service Automation"
+      ]
+    },
+    {
+      "logicalName": "msdyn_uniquenumber",
+      "name": "Unique Number",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_workorder",
+      "name": "Work Order",
+      "apps": [
+        "Field Service"
+      ],
+      "note": "Self-reporting scenarios (for example an employee reporting a facilities issue) are allowed with Power Apps or Power Pages. Completing or closing work orders needs Field Service."
+    },
+    {
+      "logicalName": "msdyn_workorderdetailsgenerationqueue",
+      "name": "Work Order Details Generation Queue (Deprecated)",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_purchaseorder",
+      "name": "msdyn_purchaseorder",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_purchaseorderreceipt",
+      "name": "msdyn_purchaseorderreceipt",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_inventorytransfer",
+      "name": "msdyn_inventorytransfer",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_inventoryadjustment",
+      "name": "msdyn_inventoryadjustment",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_purchaseorderbill",
+      "name": "msdyn_purchaseorderbill",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_rma",
+      "name": "msdyn_rma",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_rmareceipt",
+      "name": "msdyn_rmareceipt",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_rtv",
+      "name": "msdyn_rtv",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_inventoryadjustmentproduct",
+      "name": "msdyn_inventoryadjustmentproduct",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_rmaproduct",
+      "name": "msdyn_rmaproduct",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_rmareceiptproduct",
+      "name": "msdyn_rmareceiptproduct",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_rmasubstatus",
+      "name": "msdyn_rmasubstatus",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_rtvproduct",
+      "name": "msdyn_rtvproduct",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_rtvsubstatus",
+      "name": "msdyn_rtvsubstatus",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_workorderservicetask",
+      "name": "msdyn_workorderservicetask",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_workorderproduct",
+      "name": "msdyn_workorderproduct",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_workorderservice",
+      "name": "msdyn_workorderservice",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_agreement",
+      "name": "msdyn_agreement",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_agreementbookingsetup",
+      "name": "msdyn_agreementbookingsetup",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_agreementinvoicesetup",
+      "name": "msdyn_agreementinvoicesetup",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_agreementbookingdate",
+      "name": "msdyn_agreementbookingdate",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_agreementinvoicedate",
+      "name": "msdyn_agreementinvoicedate",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_customerasset",
+      "name": "msdyn_customerasset",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "bookableresourcebooking",
+      "name": "bookableresourcebooking",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "bookableresource",
+      "name": "bookableresource",
+      "apps": [
+        "Field Service"
+      ]
+    },
+    {
+      "logicalName": "msdyn_timeoffrequest",
+      "name": "msdyn_timeoffrequest",
+      "apps": [
+        "Field Service"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>ViralVelocity.RecordXray</id>
+    <version>$version$</version>
+    <title>Record X-ray</title>
+    <authors>Viral Velocity</authors>
+    <owners>Viral Velocity</owners>
+    <license type="expression">MIT</license>
+    <projectUrl>https://github.com/Viral-Velocity/ViralVelocity.XrmTools</projectUrl>
+    <iconUrl>https://raw.githubusercontent.com/Viral-Velocity/ViralVelocity.XrmTools/main/assets/icons/record-xray-128.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>The full story of one Dataverse record on a single timeline.</summary>
+    <description>Paste a record URL and Record X-ray shows everything that happened to it on one timeline: audited field changes with readable before and after values, plug-ins that ran (from trace logs), flow runs it likely triggered, system jobs regarding it, sharing and ownership, and every column including ones that aren't on any form. Check exactly what one user can do with the record. Free and open source from Viral Velocity.</description>
+    <releaseNotes>First release.</releaseNotes>
+    <copyright>Copyright © 2026 Viral Velocity Ltd</copyright>
+    <tags>XrmToolBox Dataverse Dynamics365 PowerPlatform Audit Troubleshooting Support Timeline Security ViralVelocity</tags>
+    <dependencies>
+      <group targetFramework=".NETFramework4.8">
+        <dependency id="XrmToolBox" version="1.2025.10.74" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <!-- XrmToolBox only installs files under Plugins. Only the tool DLL ships: everything else comes with XrmToolBox. -->
+    <file src="ViralVelocity.RecordXray.dll" target="lib\net48\Plugins\ViralVelocity.RecordXray.dll" />
+  </files>
+</package>

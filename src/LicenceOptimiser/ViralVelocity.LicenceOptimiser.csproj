@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>ViralVelocity.LicenceOptimiser</AssemblyName>
+    <RootNamespace>ViralVelocity.LicenceOptimiser</RootNamespace>
+    <Title>Licence Optimiser</Title>
+    <Description>Compare what each user actually does in Dataverse with the licences they hold, and flag savings to review.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Web.Extensions" />
+    <!-- The same rules file can feed the Viral Velocity licensing calculator. -->
+    <EmbeddedResource Include="Rules\restricted-tables.json" LogicalName="ViralVelocity.LicenceOptimiser.restricted-tables.json" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,5 @@
+<Project>
+  <!-- Shared settings for every Viral Velocity XrmTools project. -->
+  <Import Project="$(MSBuildThisFileDirectory)build\Common.props" />
+  <Import Project="$(MSBuildThisFileDirectory)build\XrmToolBox.props" />
+</Project>

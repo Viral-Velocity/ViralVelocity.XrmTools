@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <!-- The nuspec picks the built DLL up from the output folder. -->
+    <NuspecBasePath>$(OutDir)</NuspecBasePath>
+    <NuspecFile>$(MSBuildProjectDirectory)\$(AssemblyName).nuspec</NuspecFile>
+  </PropertyGroup>
+</Project>

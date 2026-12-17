@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>ViralVelocity.CopilotReady</AssemblyName>
+    <RootNamespace>ViralVelocity.CopilotReady</RootNamespace>
+    <Title>Copilot Ready</Title>
+    <Description>Find and fill missing Dataverse table and column descriptions so Copilot and agents understand your data.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Security" />        <!-- DPAPI for the stored API key -->
+    <Reference Include="System.Web.Extensions" />  <!-- JavaScriptSerializer, avoids a Newtonsoft dependency -->
+  </ItemGroup>
+</Project>

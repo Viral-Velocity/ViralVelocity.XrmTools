@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>ViralVelocity.LicenceOptimiser</id>
+    <version>$version$</version>
+    <title>Licence Optimiser</title>
+    <authors>Viral Velocity</authors>
+    <owners>Viral Velocity</owners>
+    <license type="expression">MIT</license>
+    <projectUrl>https://github.com/Viral-Velocity/ViralVelocity.XrmTools</projectUrl>
+    <iconUrl>https://raw.githubusercontent.com/Viral-Velocity/ViralVelocity.XrmTools/main/assets/icons/licence-optimiser-128.png</iconUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <summary>Compare what each user actually does with the licences they hold.</summary>
+    <description>Licence Optimiser reads sign-ins from the audit log and counts the records each user created or changed, table by table. It flags writes to Dynamics 365 restricted tables, compares activity with the licences in your Microsoft 365 user export, and suggests licences worth reviewing: inactive users, read-only users, and Dynamics 365 users who only touch non-restricted tables. Read-only. Free and open source from Viral Velocity.</description>
+    <releaseNotes>First release.</releaseNotes>
+    <copyright>Copyright © 2026 Viral Velocity Ltd</copyright>
+    <tags>XrmToolBox Dataverse Dynamics365 PowerPlatform Licensing Licences Cost Audit Users Dynamics365 ViralVelocity</tags>
+    <dependencies>
+      <group targetFramework=".NETFramework4.8">
+        <dependency id="XrmToolBox" version="1.2025.10.74" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <!-- XrmToolBox only installs files under Plugins. Only the tool DLL ships: everything else comes with XrmToolBox. -->
+    <file src="ViralVelocity.LicenceOptimiser.dll" target="lib\net48\Plugins\ViralVelocity.LicenceOptimiser.dll" />
+  </files>
+</package>

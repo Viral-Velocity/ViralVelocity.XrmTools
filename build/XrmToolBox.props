@@ -1,0 +1,7 @@
+<Project>
+  <ItemGroup>
+    <!-- Brings XrmToolBox.Extensibility, McTools.Xrm.Connection and the Dataverse SDK.
+         These ship with XrmToolBox itself, so only the tool DLL goes into the package. -->
+    <PackageReference Include="XrmToolBoxPackage" Version="1.2025.10.74" ExcludeAssets="runtime" />
+  </ItemGroup>
+</Project>
